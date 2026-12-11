@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rio Dwi Chandra | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><nav class="wrap">
+  <b>Rio Dwi Chandra</b>
+  <ul>
+    <li><a href="#home">Home</a></li><li><a href="#about">About Me</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+    <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="id" aria-pressed="false">ID</button>
+</div>
+  </ul>
+</nav></header>
+
+<main>
+<div class="wrap hero" id="home">
+  <div class="txt">
+    <h1>Hello! I’m <b>Rio Dwi Chandra</b>.</h1>
+    <p><b>Computer Science</b> student at BINUS @Alam Sutera with a strong foundation in <b>data processing and databases</b>.</p>
+    <div class="btns"><a class="btn" href="#about">About Me</a><a class="btn" href="#contact">My Contacts</a><a class="btn" href="cv.pdf">My CV</a></div>
+  </div>
+  <div class="circle"><img id="me" src="/assets/profile.png" alt=""></div>
+
+</div>
+
+<div class="band" data-text="ABOUT ME"></div>
+
+<section class="wrap about" id="about">
+  <p>I’m a Computer Science student and part-time lab assistant!</p>
+  <p>I am interested in data processing and data engineering, especially building pipelines that turn messy data into clean, well-structured databases.</p>
+  <p>I have experience working with several programming and query languages, including Python, R, C, C#, Java, and SQL (via MySQL).</p>
+  <p>I am also experienced with various data applications, platforms, and operating systems, such as Power BI, Tableau, Pentaho, Airflow, MySQL, and Linux.</p>
+</section>
+
+<div class="band" data-text="EXPERIENCE"></div>
+
+<section class="wrap" id="experience">
+  <h2>Work Experience</h2>
+
+  <article class="entry">
+    <div><h3>PT. Vision Cemerlang</h3><p class="date">July - December 2022</p>
+    <p class="desc">Spent six months in the studio and network operations team of a cable TV and fiber internet provider. I configured network devices (MikroTik routers, ZTE access points), handled IP addressing, DHCP, and DNS setup, and backed up and restored device configurations. I also maintained weekly signal-quality logs for 64 TV channels, and organized media files on a remote server. These tasks taught me to keep records accurate, follow procedures exactly, and treat uptime seriously for a 24/7 service.</p></div>
+    <figure class="carousel" data-set="vision" style="margin:0"></figure>
+  </article>
+
+  <article class="entry">
+    <div><h3>Part-Time Lab Software BINUS @Alam Sutera</h3><p class="date">February 2025 - Current</p>
+    <p class="desc">Taught lab sessions to undergraduate students across eight subjects: Pattern Software Design, Object-Oriented Programming, Data Mining, Computer Vision, Algorithm and Programming, Code Reengineering, Scientific Computing, Basic Programming, and Speech Recognition. I also wrote lab exam questions, graded student work, and proctored exams. Explaining technical concepts to students at different levels has helped my communication, and grading and exam-writing taught me precision and fairness. I was awarded Best Part-Time Assistant twice.</p></div>
+    <figure class="carousel" data-set="lab" style="margin:0"></figure>
+  </article>
+
+  <h2>Organizational Experience</h2>
+
+  <article class="entry">
+    <div><h3>Keluarga Mahasiswa Buddhis Dhammavaddhana</h3><p class="date">January 2025 - Current</p>
+    <p class="desc">Active in a Buddhist student organization, taking on a different role in multiple events. I was the PIC of Green Hope 1, a tree-planting visit to a nursing home. I also managed volunteer recruitment and became the operator for Asadha Puja, helped write and act in a stage drama and prepared equipment for DV Teach, and volunteered in both Malam Keakraban and Kathina Puja. These events taught me to coordinate with teams, meet deadlines, and step in whenever help is needed.</p></div>
+    <figure class="carousel" data-set="kmbd" style="margin:0"></figure>
+  </article>
+
+  <article class="entry">
+    <div><h3>Hapkido BINUS</h3><p class="date">January 2025 - Current</p>
+    <p class="desc">Held progressively larger roles in a student martial arts organization. I started in the internal division, managing attendance records, then served as Secretary for two major events (Pengabdian Kepada Masyarakat 2025 and Latihan Dasar Kepemimpinan Aktivis 2026), preparing proposals and final reports, and presented “Administration &amp; Operation” material as a speaker. As Coordinator of Publication and External Division, I led a team producing social media posts and videos and managed Media Partner relationships with other organizations. I also served as PIC of Latihan Dasar Kepemimpinan Calon Pengurus 2026, leading a team to prepare new activists for staff roles, and spoke on “Branding.”</p></div>
+    <figure class="carousel" data-set="hapkido" style="margin:0"></figure>
+  </article>
+</section>
+
+<div class="band" data-text="PROJECTS"></div>
+
+<section class="wrap" id="projects">
+  <h2>Projects</h2>
+
+  <article class="entry pj">
+    <div><h3>Retail Database Redesign</h3>
+    <p class="desc">Took a flat and messy online retail dataset and turned it into a normalized MySQL database. We cleaned the data with Python, designed a 6-table schema in 3NF, and loaded it in batches. We then wrote the transactional queries, analytical reports, triggers, and a stored procedure to automate inventory updates and customer invoice lookups.</p></div>
+    <figure class="carousel" data-set="retail" style="margin:0"></figure>
+  </article>
+
+  <article class="entry pj">
+    <div><h3>EquiHire: Recruitment Platform</h3>
+    <p class="desc">A web-based recruitment platform that hides sensitive candidate attributes (photo, gender, personal contact) during early screening, so recruiters judge applicants on skills and experience first. Job seekers can search and filter vacancies, manage their profile and CV, and apply for jobs. Companies get a recruitment dashboard to manage postings and review applicants. The project was built with Scrum and aims to reduce gender bias in hiring, especially for young women and fresh graduates.</p></div>
+    <figure class="carousel" data-set="equihire" style="margin:0"></figure>
+  </article>
+
+  <article class="entry pj">
+    <div><h3>California Real Estate Data Pipeline</h3>
+    <p class="desc">An end-to-end ETL pipeline that takes raw California real estate data, cleans and transforms it, loads it into a star-schema data warehouse, and refreshes it automatically every day. The final data feeds a Power BI dashboard showing property counts, average price, and price per square foot across counties and home types.</p></div>
+    <figure class="carousel" data-set="pipeline" style="margin:0"></figure>
+  </article>
+
+  <article class="entry pj">
+    <div><h3>Employee Attrition Dashboard</h3>
+    <p class="desc">An interactive Tableau dashboard analyzing 100,000 employee records across 9 departments over a 10-year period (2015-2025). The project set out to answer one question: where does attrition concentrate, and does overtime actually drive it? The dashboard tracks monthly headcount against resignations, and breaks attrition down by department, job title, and education level, with filters for department and role.</p></div>
+    <figure class="carousel" data-set="attrition" style="margin:0"></figure>
+  </article>
+
+  <article class="entry pj">
+    <div><h3>HR Attrition Analysis &amp; Prediction</h3>
+    <p class="desc">An analytics project on a hypothetical multinational HR dataset of 2 million employee records with 12 attributes. We cleaned and explored the data, then trained classification models to predict employee status (Active, Resigned, Terminated, Retired). The goal was to test whether salary drives attrition and to see what HR could actually predict from this data.</p></div>
+    <figure class="carousel" data-set="hr" style="margin:0"></figure>
+  </article>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>My Contacts!</h2>
+  <ul>
+    <li><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:rio.chandra002@binus.ac.id">rio.chandra002@binus.ac.id</a></li>
+    <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13c0-2 1.5-3 3-3s2.500 1 2.500 3v4"/></svg><a href="https://www.linkedin.com/in/rio-dwi-chandra-683792325/" target="_blank" rel="noopener">https://www.linkedin.com/in/rio-dwi-chandra-683792325/</a></li>
+    <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.500 6.500v.01"/></svg><a href="https://www.instagram.com/rio_two_chandra" target="_blank" rel="noopener">@rio_two_chandra</a></li>
+    <li><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><a href="tel:+6281372386578">+62 813-7238-6578</a></li>
+    <li><svg viewBox="0 0 24 24"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500z"/><path d="M9 8.500c0 4 2.500 6.500 6.500 6.500l1-1.500-2-1-1 .7c-1-.4-2-1.400-2.400-2.400l.7-1-1-2z"/></svg><a href="https://wa.me/6281372386578" target="_blank" rel="noopener">+62 813-7238-6578</a></li>
+  </ul>
+</div></footer>
+
+<script src="script.js"></script>
+<script src="translate.js"></script>
+</body>
+</html>
