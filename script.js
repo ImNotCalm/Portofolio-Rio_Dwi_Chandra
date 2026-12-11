@@ -1,9 +1,3 @@
-/* ============================================================
-   CAROUSEL CONTENT: to add a picture, copy one line like
-     { src: "images/my-photo.jpg", caption: "My caption", link: "https://example.com" },
-   and paste it inside the matching list. "link" is optional ("" hides it).
-   The Next Image button appears automatically when a list has 2+ items.
-   ============================================================ */
 const ph = (t, c) => "data:image/svg+xml," + encodeURIComponent(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="${c}"/><text x="400" y="310" font-family="Arial" font-size="34" fill="#fff" text-anchor="middle">${t}</text></svg>`);
 
@@ -54,8 +48,6 @@ const CAROUSELS = {
   ],
 };
 
-/* ---------- carousel engine (no need to edit) ---------- */
-/* ---------- carousel engine (no need to edit) ---------- */
 document.querySelectorAll(".carousel").forEach(el => {
   const slides = CAROUSELS[el.dataset.set] || [];
   let i = 0;
@@ -63,7 +55,6 @@ document.querySelectorAll(".carousel").forEach(el => {
     `<button class="next" type="button">Next Image <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>`;
   const img = el.querySelector("img"), caps = el.querySelector(".caps"), btn = el.querySelector(".next");
 
-  // every slide's caption sits in the same grid cell, so the cell is always as tall as the longest one
   slides.forEach(s => {
     const box = document.createElement("div");
     const p = document.createElement("p");
@@ -90,7 +81,6 @@ document.querySelectorAll(".carousel").forEach(el => {
   if (slides.length) show();
 });
 
-/* ---------- endless scrolling divider text ---------- */
 document.querySelectorAll(".band").forEach(b => {
   const unit = `${b.dataset.text} \u2022 `;
   const count = Math.ceil(Math.max(screen.width, innerWidth) / 70) + 4;

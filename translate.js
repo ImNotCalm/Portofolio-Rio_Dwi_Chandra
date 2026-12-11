@@ -125,7 +125,6 @@
     try { localStorage.setItem("lang", lang); } catch (e) {}
   }
 
-  // keep captions translated when the carousel moves to the next image
   const watcher = new MutationObserver(muts => muts.forEach(m => translateCaption(m.target)));
   document.querySelectorAll(".cap p").forEach(p => watcher.observe(p, { childList: true }));
 
