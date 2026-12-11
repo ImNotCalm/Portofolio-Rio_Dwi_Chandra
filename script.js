@@ -16,7 +16,7 @@ proy = "assets/Proyek/"
 const CAROUSELS = {
   vision: [
     { src: magang + "unnamed.webp", caption: "PT. Vision Cemerlang Office", link: ""},
-    { src: magang + "20221212_144325.jpg", caption: "Weekly Checks of the Channel's db RF Frequency", link: "" }
+    { src: magang + "20221212_144325.jpg", caption: "Weekly Checks of the Channel's RF Frequency (db)", link: "" }
   ],
   lab: [
     { src: aslab + "Kelas Computer Vision.jpg", caption: "Class of Computer Vision Lab", link: "" },
@@ -50,7 +50,7 @@ const CAROUSELS = {
     { src: proy + "4.jpg", caption: "Employee Attrition Dashboard", link: "https://public.tableau.com/app/profile/yuan.fellix/viz/HrDashboard_DavisKel4rework_size/MainDashboard" },
   ],
   hr: [
-    { src: "5.jpg", caption: "Evaluation of the Classification Model", link: "" },
+    { src: proy + "5.jpg", caption: "Evaluation of the Classification Model", link: "" },
   ],
 };
 
