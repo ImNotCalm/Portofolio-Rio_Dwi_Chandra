@@ -55,17 +55,35 @@ const CAROUSELS = {
 };
 
 /* ---------- carousel engine (no need to edit) ---------- */
+/* ---------- carousel engine (no need to edit) ---------- */
 document.querySelectorAll(".carousel").forEach(el => {
   const slides = CAROUSELS[el.dataset.set] || [];
   let i = 0;
-  el.innerHTML = `<img alt=""><div class="cap"><div><p aria-live="polite"></p><a target="_blank" rel="noopener"></a></div>` +
+  el.innerHTML = `<img alt=""><div class="cap"><div class="caps"></div>` +
     `<button class="next" type="button">Next Image <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div>`;
-  const img = el.querySelector("img"), p = el.querySelector("p"), a = el.querySelector("a"), btn = el.querySelector(".next");
-  const show = () => {
-    const s = slides[i];
-    img.src = s.src; img.alt = s.caption;
+  const img = el.querySelector("img"), caps = el.querySelector(".caps"), btn = el.querySelector(".next");
+
+  // every slide's caption sits in the same grid cell, so the cell is always as tall as the longest one
+  slides.forEach(s => {
+    const box = document.createElement("div");
+    const p = document.createElement("p");
     p.textContent = s.caption;
-    a.textContent = s.link; a.href = s.link || "#"; a.hidden = !s.link;
+    box.append(p);
+    const link = (s.link || "").trim();
+    if (link) {
+      const a = document.createElement("a");
+      a.href = link; a.textContent = link; a.target = "_blank"; a.rel = "noopener";
+      box.append(a);
+    }
+    caps.append(box);
+  });
+
+  const show = () => {
+    img.src = slides[i].src; img.alt = slides[i].caption;
+    [...caps.children].forEach((box, k) => {
+      box.classList.toggle("on", k === i);
+      box.setAttribute("aria-hidden", String(k !== i));
+    });
   };
   btn.hidden = slides.length < 2;
   btn.addEventListener("click", () => { i = (i + 1) % slides.length; show(); });
@@ -79,6 +97,3 @@ document.querySelectorAll(".band").forEach(b => {
   const half = unit.repeat(count);
   b.innerHTML = `<div class="track" aria-hidden="true"><span>${half}</span><span>${half}</span></div>`;
 });
-
-/* photo fallback if profile.png is missing */
-document.getElementById("me").addEventListener("error", e => { e.target.src = ph("Add profile.png", "#80cbd6"); }, { once: true });

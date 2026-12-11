@@ -90,7 +90,7 @@
   function translateCaption(p) {
     if (lang === "id") {
       const t = CAPTIONS[p.textContent];
-      if (t) { p.dataset.en = p.textContent; p.textContent = t; }
+      if (t && t !== p.textContent) { p.dataset.en = p.textContent; p.textContent = t; }
     } else if (p.dataset.en && !(p.textContent in CAPTIONS)) {
       p.textContent = p.dataset.en;
     }
